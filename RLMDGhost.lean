@@ -24,6 +24,10 @@ import RLMDGhost.Tightness.Theorem11
 import RLMDGhost.Tightness.Theorem5
 import RLMDGhost.Tightness.Theorem4
 import RLMDGhost.Tightness.Theorem10
+import RLMDGhost.Decay.Basic
+import RLMDGhost.Decay.Theorem5Defense
+import RLMDGhost.Decay.Theorem11Defense
+import RLMDGhost.Decay.Frontier
 import RLMDGhost.FastConfirmation.Basic
 import RLMDGhost.FastConfirmation.Lemma5
 import RLMDGhost.FastConfirmation.Theorem12
