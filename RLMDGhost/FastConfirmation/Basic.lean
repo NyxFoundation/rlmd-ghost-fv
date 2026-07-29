@@ -6,7 +6,7 @@ import RLMDGhost.Security.Basic
 Fast confirmation (§B) is an *optimistic single-slot* confirmation rule: an
 honest validator fast confirms a block `B` at slot `t` when it observes at least
 `⌈2n/3⌉` slot-`t` votes for `B`. On top of the fully synchronous RLMD-GHOST
-model of Track C (fast confirmations only *add* to the protocol — the reorg /
+model of the RLMD-GHOST security layer (fast confirmations only *add* to the protocol — the reorg /
 availability results of Lemma 4 / Theorems 6–7 still hold), this layer adds the
 abstract fast-confirmation interface (Barrier 4) that Lemma 5 and Theorems 12–14
 consume.

@@ -39,7 +39,7 @@ Formalization of the numbered statements of *Recent Latest Message Driven
 GHOST* (D'Amato & Zanolini, arXiv:2302.11326, CSF 2024), following
 `docs/formalization-strategy.md`.
 
-Track A (§3.6, the abstract propose-vote-merge framework): Lemma 1,
+Propose-vote-merge framework (§3.6, abstract): Lemma 1,
 Lemma 2 (good event threaded as a hypothesis, Barrier 1; probabilistic content
 in `RLMDGhost.Probabilistic`), Proposition 1, Theorem 1, Theorem 2.
 -/

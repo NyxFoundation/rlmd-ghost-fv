@@ -15,7 +15,7 @@ E.active v (E.slotStart t)) : PivotEveryWindow E κ`. That axiom is
 *inconsistent*: `Execution.pivot` is an unconstrained field, not
 tied to `active` or to any proposer lottery, so the axiom can be instantiated
 at an execution with `pivot := fun t => t = 2` and `active := fun _ _ => True`
-(e.g. the Track D witnesses), from which `False` is derivable. More
+(e.g. the tightness witnesses), from which `False` is derivable. More
 fundamentally, the paper's Lemma 2 is a *probabilistic* statement — the good
 event holds with overwhelming probability over the proposer lottery, within a
 polynomial time horizon — and no sound deterministic axiom over bare

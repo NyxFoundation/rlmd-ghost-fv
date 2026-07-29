@@ -12,7 +12,7 @@ set_option linter.unusedSectionVars false
 /-!
 # Tightness witnesses — a concrete RLMD-GHOST view/filter/fork-choice model
 
-The Track B/D negative results are existence statements: a compliant execution
+The GHOST-separation and tightness negative results are existence statements: a compliant execution
 of the protocol violating a security property. Exhibiting one requires a
 *concrete* model discharging the abstract interfaces (`Spec`,
 `RLMDGhostBase`, …) — this file provides the reusable operational layer, over

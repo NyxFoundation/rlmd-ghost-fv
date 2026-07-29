@@ -1,6 +1,6 @@
 ---
 title: RLMD-GHOST Lean 4 Formalization Strategy
-last_updated: 2026-07-06
+last_updated: 2026-07-29
 tags:
   - lean4
   - formal-verification
@@ -62,7 +62,7 @@ dependents.
 **No `axiom lemma2`.** Phase 1 originally declared the good event as an axiom
 (`∀ E, fairness of `active` ⇒ `PivotEveryWindow E κ`). That axiom was found to
 be **inconsistent**: `Execution.pivot` is an unconstrained field with no tie to
-the proposer lottery, so the axiom could be instantiated at the Track D witness
+the proposer lottery, so the axiom could be instantiated at the tightness witness
 executions (e.g. `pivot t := t = 2`, `active ≡ True`) and `False` derived. It
 has been **removed** — no theorem ever depended on it (all dependents thread
 `PivotEveryWindow` as a premise), so no proof changed. A sound axiom of this
@@ -153,19 +153,19 @@ every `τ`, with LMD-GHOST rendered exactly by the full-history fork choice
 window simultaneously (`∀ W`), the finitization of the paper's
 `(∞, π)`-compliance.
 
-## Track structure and dependency graph
+## Proof-layer structure and dependency graph
 
 Five layers, matching the paper's organization.
 
-- **Track A — propose-vote-merge framework (§3.6):** Lem 1, Lem 2, Prop 1,
+- **Propose-vote-merge framework (§3.6):** Lem 1, Lem 2, Prop 1,
   Thm 1, Thm 2. Abstract reorg resilience ⇒ dynamic availability.
-- **Track B — GHOST instantiations & separations (§4):** Lem 3, Thm 3 (LMD-GHOST
+- **GHOST instantiations & separations (§4):** Lem 3, Thm 3 (LMD-GHOST
   strong reorg resilience), Thm 4 (LMD-GHOST not dynamically-available), Thm 5
   (Goldfish not asynchrony-resilient).
-- **Track C — RLMD-GHOST security (§5.2):** Lem 4, Thm 6 (η-reorg), Thm 7
+- **RLMD-GHOST security (§5.2):** Lem 4, Thm 6 (η-reorg), Thm 7
   (η-dynamic-availability), Thm 8 ((η, η−1)-asynchrony-resilience).
-- **Track D — tightness / limitations (App. A):** Thm 9, 10, 11.
-- **Track E — fast confirmations (App. B):** Lem 5, Thm 12, 13, 14.
+- **Tightness / limitations (App. A):** Thm 9, 10, 11.
+- **Fast confirmations (App. B):** Lem 5, Thm 12, 13, 14.
 
 Dependency adjacency list (`X ← {…}`; `[prob]` is the Lemma 2 axiom of Barrier 1,
 `[crypto]` the idealized-cryptography axioms of Barrier 2, `[attack]` a self-

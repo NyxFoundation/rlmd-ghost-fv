@@ -47,18 +47,18 @@ Barrier 1 of the strategy doc.)
 
 Statement coverage — all 20 numbered statements are closed:
 
-- **Track A** (§3.6, abstract propose-vote-merge framework): Lemma 1,
+- **Propose-vote-merge framework** (§3.6, abstract): Lemma 1,
   Proposition 1, Theorems 1–2, under `RLMDGhost/ProposeVoteMerge/`; the Lemma 2
   good event is defined in `RLMDGhost/Axioms.lean` and threaded as a premise.
-- **Track B** (§4, GHOST instantiations): Lemma 3 and Theorem 3, under
+- **GHOST instantiations** (§4): Lemma 3 and Theorem 3, under
   `RLMDGhost/GhostInstantiations/`, on the GHOST weight layer of
   `RLMDGhost/Ghost.lean`.
-- **Track C** (§5.2, RLMD-GHOST security): Lemma 4 and Theorems 6–8, under
+- **RLMD-GHOST security** (§5.2): Lemma 4 and Theorems 6–8, under
   `RLMDGhost/Security/`, on the generalized sleepy model of
   `RLMDGhost/Model.lean` (per-slot honest/corrupted `Finset`s, the
   `η`-sleepiness and `(η, η−1)`-compliance inequalities) and the abstract
   RLMD filter interface of `RLMDGhost/Security/Basic.lean`.
-- **Track D** (App. A + the §4 negative results, tightness): Theorems 4, 5, 9,
+- **Tightness / limitations** (App. A + the §4 negative results): Theorems 4, 5, 9,
   10, 11, under `RLMDGhost/Tightness/`, on the reusable witness layer
   (`Witness.lean`/`WitnessBase.lean`): a concrete four-block tree, views as
   known-blocks × vote-tables, an operational `FIL_rlmd`, and GHOST fork choices
@@ -69,7 +69,7 @@ Statement coverage — all 20 numbered statements are closed:
   for LMD-GHOST (full-history fork choice, corruption delayed past the
   `τ`-window); Theorems 5 and 11 certify their tpa witnesses at **every**
   sleepiness window simultaneously (the paper's `(∞, π)`-compliance).
-- **Track E** (App. B, fast confirmations): Lemma 5 and Theorems 12–14, under
+- **Fast confirmations** (App. B): Lemma 5 and Theorems 12–14, under
   `RLMDGhost/FastConfirmation/`. Theorem 12 composes Lemma 5 with Lemma 4
   through the shared reorg-resilience induction; Theorem 13 *proves* the safety
   of the combined κ-deep + fast rule by reduction to Theorems 12/6 and standard
