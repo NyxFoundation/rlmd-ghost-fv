@@ -29,7 +29,7 @@ lives in the protocol mechanics (`Spec` and the `RLMDGhostModel` interface of
 `RLMDGhost.Security.Basic`).
 
 The `(τ, π)`-compliance vocabulary and the temporary period of asynchrony
-(`(η−1)`-tpa) used by Theorem 8 and Track D extend this file when those
+(`(η−1)`-tpa) used by Theorem 8 and the tightness layer extend this file when those
 statements are taken up.
 -/
 

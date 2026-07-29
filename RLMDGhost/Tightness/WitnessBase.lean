@@ -10,7 +10,7 @@ bookkeeping (`count_le_weight_votesV`, `card_votesV_le_weight_add`,
 §2 consistency of the fork choice (`fcV_consistency`) over an *arbitrary* finite
 validator type. This file bundles them into the abstract `RLMDGhostBase`
 interface, so that any adversarial `Execution` whose fork choice is `fcV` — the
-common shape of every Track B/D impossibility construction — obtains its
+common shape of every GHOST-separation / tightness impossibility construction — obtains its
 `RLMDGhostBase` for free.
 
 `witnessBase` takes the two structural facts that tie a concrete `Execution` to
